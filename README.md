@@ -119,29 +119,29 @@ baselines that were available at publication time, and 95% intervals from
 resampling whole target days.
 
 <!-- track-record:begin -->
-38 forecasts, one per station day from 2026-09-21 to 2026-10-28, graded on 36 target days through 2026-10-28: 151,353 prospective cell-days (leads 2-7), 719 of them new fire activity.
+40 forecasts, one per station day from 2026-09-21 to 2026-10-30, graded on 39 target days through 2026-10-31: 164,907 prospective cell-days (leads 2-7), 815 of them new fire activity.
 
 | Leads 2-7, as published | ROC-AUC | New activity in the forecast's riskiest 10% |
 |---|---:|---:|
-| **This model** | 0.734 | 28.7% |
-| Large-fire model | 0.665 | 31.6% |
-| Normal for the month | 0.695 | 24.6% |
-| Fire next door (last 48 h) | 0.606 | 30.6% |
+| **This model** | 0.728 | 27.0% |
+| Large-fire model | 0.647 | 29.8% |
+| Normal for the month | 0.692 | 24.4% |
+| Fire next door (last 48 h) | 0.606 | 29.2% |
 
 **So far the published model is ahead of normal for the month on ranking (ROC-AUC), ahead of fire next door on ranking (ROC-AUC), not yet distinguishable from normal for the month on the top 10%, and not yet distinguishable from fire next door on the top 10%.** Each call is made by the 95% interval of the edge, not by the point estimate.
 
-95% intervals from resampling whole target days: the model's ROC-AUC 0.696 to 0.770; its top-10% capture 21.8% to 35.7%; its edge on normal for the month -4.0 to +12.3 points; its edge on fire next door -8.7 to +4.8 points.
+95% intervals from resampling whole target days: the model's ROC-AUC 0.689 to 0.764; its top-10% capture 21.0% to 33.7%; its edge on normal for the month -4.8 to +10.6 points; its edge on fire next door -8.9 to +5.1 points.
 
 | Lead (days) | Cell-days | New activity | Model ROC-AUC | Model top 10% | Normal top 10% | Fire next door top 10% |
 |---:|---:|---:|---:|---:|---:|---:|
-| 0 (not a forecast) | 28,614 | 139 | 0.734 | 26.6% | 23.7% | 44.6% |
-| 1 (not a forecast) | 27,861 | 132 | 0.727 | 25.0% | 22.7% | 33.3% |
-| 2 | 27,108 | 128 | 0.734 | 28.1% | 23.4% | 27.3% |
-| 3 | 26,355 | 123 | 0.731 | 26.8% | 24.4% | 30.9% |
-| 4 | 25,602 | 120 | 0.731 | 29.2% | 23.3% | 33.3% |
-| 5 | 24,849 | 118 | 0.731 | 29.7% | 25.4% | 31.4% |
-| 6 | 24,096 | 117 | 0.737 | 29.1% | 24.8% | 29.9% |
-| 7 | 23,343 | 113 | 0.738 | 29.2% | 26.5% | 31.0% |
+| 0 (not a forecast) | 30,120 | 150 | 0.731 | 25.3% | 22.7% | 44.0% |
+| 1 (not a forecast) | 30,120 | 148 | 0.723 | 23.6% | 23.0% | 31.8% |
+| 2 | 29,367 | 144 | 0.729 | 27.8% | 22.9% | 27.1% |
+| 3 | 28,614 | 139 | 0.726 | 25.2% | 23.7% | 30.2% |
+| 4 | 27,861 | 136 | 0.727 | 27.9% | 23.5% | 31.6% |
+| 5 | 27,108 | 134 | 0.724 | 26.1% | 25.4% | 29.9% |
+| 6 | 26,355 | 133 | 0.731 | 27.8% | 24.8% | 27.8% |
+| 7 | 25,602 | 129 | 0.733 | 27.1% | 26.4% | 28.7% |
 <!-- track-record:end -->
 
 ## Every version tracked and registered in MLflow

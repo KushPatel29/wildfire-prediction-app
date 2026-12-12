@@ -6,262 +6,262 @@
     "top_share": 0.1
   },
   "first_target_day": "2026-09-21",
-  "last_target_day": "2026-10-28",
+  "last_target_day": "2026-10-31",
   "first_forecast": "2026-09-21",
-  "last_forecast": "2026-10-28",
+  "last_forecast": "2026-10-30",
   "strictly_prospective_rows": 1.0,
   "by_lead": [
     {
       "lead_days": 0,
       "prospective_share": 0.0,
-      "cell_days": 28614,
-      "new_detections": 139,
-      "target_days": 38,
-      "forecasts": 38,
+      "cell_days": 30120,
+      "new_detections": 150,
+      "target_days": 40,
+      "forecasts": 40,
       "model": {
-        "roc_auc": 0.7344759065442993,
-        "top_decile_capture": 0.26618705035971224
+        "roc_auc": 0.7305563341118896,
+        "top_decile_capture": 0.25333333333333335
       },
       "large_fire_model": {
-        "roc_auc": 0.668494135332647,
-        "top_decile_capture": 0.2949640287769784
+        "roc_auc": 0.6615963741519297,
+        "top_decile_capture": 0.3
       },
       "normal_for_the_month": {
-        "roc_auc": 0.6962602560620511,
-        "top_decile_capture": 0.23741007194244604
+        "roc_auc": 0.6919541763986208,
+        "top_decile_capture": 0.22666666666666666
       },
       "fire_next_door": {
-        "roc_auc": 0.701356231959121,
-        "top_decile_capture": 0.4460431654676259
+        "roc_auc": 0.7013573573573574,
+        "top_decile_capture": 0.44
       }
     },
     {
       "lead_days": 1,
-      "prospective_share": 0.32432432432432434,
-      "cell_days": 27861,
-      "new_detections": 132,
-      "target_days": 37,
-      "forecasts": 37,
+      "prospective_share": 0.3,
+      "cell_days": 30120,
+      "new_detections": 148,
+      "target_days": 40,
+      "forecasts": 40,
       "model": {
-        "roc_auc": 0.7269517090192195,
-        "top_decile_capture": 0.25
+        "roc_auc": 0.7228031072244003,
+        "top_decile_capture": 0.23648648648648649
       },
       "large_fire_model": {
-        "roc_auc": 0.6704448466051842,
-        "top_decile_capture": 0.3106060606060606
+        "roc_auc": 0.6555539674867715,
+        "top_decile_capture": 0.30405405405405406
       },
       "normal_for_the_month": {
-        "roc_auc": 0.6897156406650078,
-        "top_decile_capture": 0.22727272727272727
+        "roc_auc": 0.6879163796119622,
+        "top_decile_capture": 0.22972972972972974
       },
       "fire_next_door": {
-        "roc_auc": 0.6256357527454575,
-        "top_decile_capture": 0.3333333333333333
+        "roc_auc": 0.617796429820986,
+        "top_decile_capture": 0.31756756756756754
       }
     },
     {
       "lead_days": 2,
       "prospective_share": 1.0,
-      "cell_days": 27108,
-      "new_detections": 128,
-      "target_days": 36,
-      "forecasts": 36,
+      "cell_days": 29367,
+      "new_detections": 144,
+      "target_days": 39,
+      "forecasts": 39,
       "model": {
-        "roc_auc": 0.7341091780948851,
-        "top_decile_capture": 0.28125
+        "roc_auc": 0.7289175050473942,
+        "top_decile_capture": 0.2777777777777778
       },
       "large_fire_model": {
-        "roc_auc": 0.6739584298554485,
-        "top_decile_capture": 0.296875
+        "roc_auc": 0.6561892839354084,
+        "top_decile_capture": 0.2847222222222222
       },
       "normal_for_the_month": {
-        "roc_auc": 0.6912936086916235,
-        "top_decile_capture": 0.234375
+        "roc_auc": 0.6891796130901459,
+        "top_decile_capture": 0.22916666666666666
       },
       "fire_next_door": {
-        "roc_auc": 0.6032515404929578,
-        "top_decile_capture": 0.2734375
+        "roc_auc": 0.601481139285266,
+        "top_decile_capture": 0.2708333333333333
       }
     },
     {
       "lead_days": 3,
       "prospective_share": 1.0,
-      "cell_days": 26355,
-      "new_detections": 123,
-      "target_days": 35,
-      "forecasts": 35,
+      "cell_days": 28614,
+      "new_detections": 139,
+      "target_days": 38,
+      "forecasts": 38,
       "model": {
-        "roc_auc": 0.7313474884520117,
-        "top_decile_capture": 0.2682926829268293
+        "roc_auc": 0.7260972328370842,
+        "top_decile_capture": 0.2517985611510791
       },
       "large_fire_model": {
-        "roc_auc": 0.6672518143296712,
-        "top_decile_capture": 0.3170731707317073
+        "roc_auc": 0.6530663651694975,
+        "top_decile_capture": 0.302158273381295
       },
       "normal_for_the_month": {
-        "roc_auc": 0.6932777133123573,
-        "top_decile_capture": 0.24390243902439024
+        "roc_auc": 0.6907991990955085,
+        "top_decile_capture": 0.23741007194244604
       },
       "fire_next_door": {
-        "roc_auc": 0.6126669592404982,
-        "top_decile_capture": 0.3089430894308943
+        "roc_auc": 0.6167239974482223,
+        "top_decile_capture": 0.302158273381295
       }
     },
     {
       "lead_days": 4,
       "prospective_share": 1.0,
-      "cell_days": 25602,
-      "new_detections": 120,
-      "target_days": 34,
-      "forecasts": 34,
+      "cell_days": 27861,
+      "new_detections": 136,
+      "target_days": 37,
+      "forecasts": 37,
       "model": {
-        "roc_auc": 0.731026476205426,
-        "top_decile_capture": 0.2916666666666667
+        "roc_auc": 0.726849970826924,
+        "top_decile_capture": 0.27941176470588236
       },
       "large_fire_model": {
-        "roc_auc": 0.6697036143159877,
-        "top_decile_capture": 0.3
+        "roc_auc": 0.6528284623136902,
+        "top_decile_capture": 0.29411764705882354
       },
       "normal_for_the_month": {
-        "roc_auc": 0.6900236768437851,
-        "top_decile_capture": 0.23333333333333334
+        "roc_auc": 0.6878138757757386,
+        "top_decile_capture": 0.23529411764705882
       },
       "fire_next_door": {
-        "roc_auc": 0.6211618331894408,
-        "top_decile_capture": 0.3333333333333333
+        "roc_auc": 0.6202374953588289,
+        "top_decile_capture": 0.3161764705882353
       }
     },
     {
       "lead_days": 5,
       "prospective_share": 1.0,
-      "cell_days": 24849,
-      "new_detections": 118,
-      "target_days": 33,
-      "forecasts": 33,
+      "cell_days": 27108,
+      "new_detections": 134,
+      "target_days": 36,
+      "forecasts": 36,
       "model": {
-        "roc_auc": 0.7311911763798815,
-        "top_decile_capture": 0.2966101694915254
+        "roc_auc": 0.7244929888261664,
+        "top_decile_capture": 0.26119402985074625
       },
       "large_fire_model": {
-        "roc_auc": 0.6596716260179875,
-        "top_decile_capture": 0.3474576271186441
+        "roc_auc": 0.638886783182036,
+        "top_decile_capture": 0.31343283582089554
       },
       "normal_for_the_month": {
-        "roc_auc": 0.6876859414075109,
-        "top_decile_capture": 0.2542372881355932
+        "roc_auc": 0.6856713319293648,
+        "top_decile_capture": 0.2537313432835821
       },
       "fire_next_door": {
-        "roc_auc": 0.618752865579397,
-        "top_decile_capture": 0.3135593220338983
+        "roc_auc": 0.6107189731626586,
+        "top_decile_capture": 0.29850746268656714
       }
     },
     {
       "lead_days": 6,
       "prospective_share": 1.0,
-      "cell_days": 24096,
-      "new_detections": 117,
-      "target_days": 32,
-      "forecasts": 32,
+      "cell_days": 26355,
+      "new_detections": 133,
+      "target_days": 35,
+      "forecasts": 35,
       "model": {
-        "roc_auc": 0.7367632575939844,
-        "top_decile_capture": 0.2905982905982906
+        "roc_auc": 0.7306670975356169,
+        "top_decile_capture": 0.2781954887218045
       },
       "large_fire_model": {
-        "roc_auc": 0.6577464683307296,
-        "top_decile_capture": 0.3333333333333333
+        "roc_auc": 0.6414270459919152,
+        "top_decile_capture": 0.3082706766917293
       },
       "normal_for_the_month": {
-        "roc_auc": 0.7023084301327764,
-        "top_decile_capture": 0.24786324786324787
+        "roc_auc": 0.6985820320766067,
+        "top_decile_capture": 0.24812030075187969
       },
       "fire_next_door": {
-        "roc_auc": 0.5876791052569859,
-        "top_decile_capture": 0.29914529914529914
+        "roc_auc": 0.5858701841936088,
+        "top_decile_capture": 0.2781954887218045
       }
     },
     {
       "lead_days": 7,
       "prospective_share": 1.0,
-      "cell_days": 23343,
-      "new_detections": 113,
-      "target_days": 31,
-      "forecasts": 31,
+      "cell_days": 25602,
+      "new_detections": 129,
+      "target_days": 34,
+      "forecasts": 34,
       "model": {
-        "roc_auc": 0.7384092891782444,
-        "top_decile_capture": 0.2920353982300885
+        "roc_auc": 0.7326354367612827,
+        "top_decile_capture": 0.2713178294573643
       },
       "large_fire_model": {
-        "roc_auc": 0.6593600356572787,
-        "top_decile_capture": 0.3008849557522124
+        "roc_auc": 0.6410576999449485,
+        "top_decile_capture": 0.2868217054263566
       },
       "normal_for_the_month": {
-        "roc_auc": 0.7061474519902933,
-        "top_decile_capture": 0.26548672566371684
+        "roc_auc": 0.7017457609014195,
+        "top_decile_capture": 0.26356589147286824
       },
       "fire_next_door": {
-        "roc_auc": 0.5948085516516254,
-        "top_decile_capture": 0.30973451327433627
+        "roc_auc": 0.6018488340139445,
+        "top_decile_capture": 0.2868217054263566
       }
     }
   ],
   "prospective": {
-    "cell_days": 151353,
-    "new_detections": 719,
-    "target_days": 36,
-    "forecasts": 36,
+    "cell_days": 164907,
+    "new_detections": 815,
+    "target_days": 39,
+    "forecasts": 39,
     "model": {
-      "roc_auc": 0.7336305327415105,
-      "top_decile_capture": 0.2865090403337969
+      "roc_auc": 0.7281105960460008,
+      "top_decile_capture": 0.26993865030674846
     },
     "large_fire_model": {
-      "roc_auc": 0.6646745919883217,
-      "top_decile_capture": 0.3157162726008345
+      "roc_auc": 0.6473347399461234,
+      "top_decile_capture": 0.298159509202454
     },
     "normal_for_the_month": {
-      "roc_auc": 0.6949659716429343,
-      "top_decile_capture": 0.24617524339360222
+      "roc_auc": 0.6921852869010038,
+      "top_decile_capture": 0.2441717791411043
     },
     "fire_next_door": {
-      "roc_auc": 0.6064765792974831,
-      "top_decile_capture": 0.30598052851182195
+      "roc_auc": 0.6061898614707985,
+      "top_decile_capture": 0.2920245398773006
     }
   },
   "prospective_intervals": {
     "model_capture": [
-      0.21793616476772892,
-      0.3566460055096419
+      0.2095433456646692,
+      0.33682001414054
     ],
     "model_auc": [
-      0.6959345325573472,
-      0.7704546481170942
+      0.6893894338988391,
+      0.7636613772903711
     ],
     "edge_on_normal_capture": [
-      -0.04032651013203075,
-      0.1227244426591685
+      -0.048302298850574694,
+      0.10580707865951372
     ],
     "edge_on_normal_auc": [
-      0.014645516030567258,
-      0.06114928007561963
+      0.013689628925970587,
+      0.05825570759468551
     ],
     "edge_on_fire_next_door_capture": [
-      -0.08670387621899155,
-      0.04750373919233441
+      -0.08943005742767363,
+      0.05113828385396481
     ],
     "edge_on_fire_next_door_auc": [
-      0.08310223246023489,
-      0.17618000066537373
+      0.07583826632236604,
+      0.16783705733730864
     ],
     "draws": 1000,
     "resampled": "target days"
   },
-  "generated_on": "2026-10-29",
-  "last_hotspot_day": "2026-10-28",
-  "forecasts_graded": 38,
+  "generated_on": "2026-12-12",
+  "last_hotspot_day": "2026-12-11",
+  "forecasts_graded": 40,
   "excluded": {
-    "published": 73,
+    "published": 78,
     "off_grid": 1,
-    "republished_same_day": 34
+    "republished_same_day": 37
   },
-  "hotspot_days": 52,
-  "hotspot_days_requested": 52
+  "hotspot_days": 96,
+  "hotspot_days_requested": 96
 }

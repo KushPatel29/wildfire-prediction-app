@@ -2,7 +2,7 @@
   "schema_version": 1,
   "classification": "observed_prospective_counts_with_assumed_costs",
   "first_target_day": "2026-09-23",
-  "last_target_day": "2026-10-28",
+  "last_target_day": "2026-10-31",
   "cost_assumptions": {
     "per_selected_cell_review": 1.0,
     "per_missed_detection": 100.0,
@@ -11,105 +11,105 @@
   "slices": [
     {
       "lead_days": 2,
-      "forecast_target_groups": 36,
-      "target_days": 36,
-      "cell_days": 27108,
-      "new_detections": 128,
-      "selected_cells": 2736,
-      "caught": 36,
-      "missed": 92,
-      "selected_without_detection": 2700,
-      "capture": 0.28125,
+      "forecast_target_groups": 39,
+      "target_days": 39,
+      "cell_days": 29367,
+      "new_detections": 144,
+      "selected_cells": 2964,
+      "caught": 40,
+      "missed": 104,
+      "selected_without_detection": 2924,
+      "capture": 0.2777777777777778,
       "capture_interval_95": [
-        0.21423830594184576,
-        0.3491021185038066
+        0.21929024202842873,
+        0.3417942816676994
       ],
-      "illustrative_cost_per_forecast_target": 331.55555555555554
+      "illustrative_cost_per_forecast_target": 342.6666666666667
     },
     {
       "lead_days": 3,
-      "forecast_target_groups": 35,
-      "target_days": 35,
-      "cell_days": 26355,
-      "new_detections": 123,
-      "selected_cells": 2660,
-      "caught": 33,
-      "missed": 90,
-      "selected_without_detection": 2627,
-      "capture": 0.2682926829268293,
+      "forecast_target_groups": 38,
+      "target_days": 38,
+      "cell_days": 28614,
+      "new_detections": 139,
+      "selected_cells": 2888,
+      "caught": 35,
+      "missed": 104,
+      "selected_without_detection": 2853,
+      "capture": 0.2517985611510791,
       "capture_interval_95": [
-        0.1951167837949566,
-        0.3478357919254658
+        0.18748875899280576,
+        0.32176016830294524
       ],
-      "illustrative_cost_per_forecast_target": 333.14285714285717
+      "illustrative_cost_per_forecast_target": 349.6842105263158
     },
     {
       "lead_days": 4,
-      "forecast_target_groups": 34,
-      "target_days": 34,
-      "cell_days": 25602,
-      "new_detections": 120,
-      "selected_cells": 2584,
-      "caught": 35,
-      "missed": 85,
-      "selected_without_detection": 2549,
-      "capture": 0.2916666666666667,
+      "forecast_target_groups": 37,
+      "target_days": 37,
+      "cell_days": 27861,
+      "new_detections": 136,
+      "selected_cells": 2812,
+      "caught": 38,
+      "missed": 98,
+      "selected_without_detection": 2774,
+      "capture": 0.27941176470588236,
       "capture_interval_95": [
-        0.20967197035745425,
-        0.3826416925465838
+        0.20688286808976464,
+        0.3684303844718178
       ],
-      "illustrative_cost_per_forecast_target": 326.0
+      "illustrative_cost_per_forecast_target": 340.86486486486484
     },
     {
       "lead_days": 5,
-      "forecast_target_groups": 33,
-      "target_days": 33,
-      "cell_days": 24849,
-      "new_detections": 118,
-      "selected_cells": 2508,
+      "forecast_target_groups": 36,
+      "target_days": 36,
+      "cell_days": 27108,
+      "new_detections": 134,
+      "selected_cells": 2736,
       "caught": 35,
-      "missed": 83,
-      "selected_without_detection": 2473,
-      "capture": 0.2966101694915254,
+      "missed": 99,
+      "selected_without_detection": 2701,
+      "capture": 0.26119402985074625,
       "capture_interval_95": [
-        0.20967357910906298,
-        0.3983050847457627
+        0.17537593984962405,
+        0.3511627085100367
       ],
-      "illustrative_cost_per_forecast_target": 327.5151515151515
+      "illustrative_cost_per_forecast_target": 351.0
     },
     {
       "lead_days": 6,
-      "forecast_target_groups": 32,
-      "target_days": 32,
-      "cell_days": 24096,
-      "new_detections": 117,
-      "selected_cells": 2432,
-      "caught": 34,
-      "missed": 83,
-      "selected_without_detection": 2398,
-      "capture": 0.2905982905982906,
+      "forecast_target_groups": 35,
+      "target_days": 35,
+      "cell_days": 26355,
+      "new_detections": 133,
+      "selected_cells": 2660,
+      "caught": 37,
+      "missed": 96,
+      "selected_without_detection": 2623,
+      "capture": 0.2781954887218045,
       "capture_interval_95": [
-        0.22772075988086615,
-        0.35870261984392415
+        0.21897810218978103,
+        0.3401395975056689
       ],
-      "illustrative_cost_per_forecast_target": 335.375
+      "illustrative_cost_per_forecast_target": 350.2857142857143
     },
     {
       "lead_days": 7,
-      "forecast_target_groups": 31,
-      "target_days": 31,
-      "cell_days": 23343,
-      "new_detections": 113,
-      "selected_cells": 2356,
-      "caught": 33,
-      "missed": 80,
-      "selected_without_detection": 2323,
-      "capture": 0.2920353982300885,
+      "forecast_target_groups": 34,
+      "target_days": 34,
+      "cell_days": 25602,
+      "new_detections": 129,
+      "selected_cells": 2584,
+      "caught": 35,
+      "missed": 94,
+      "selected_without_detection": 2549,
+      "capture": 0.2713178294573643,
       "capture_interval_95": [
-        0.22825610221205186,
-        0.35715737514518003
+        0.2049131922034336,
+        0.3384615384615385
       ],
-      "illustrative_cost_per_forecast_target": 334.06451612903226
+      "illustrative_cost_per_forecast_target": 352.47058823529414
     }
   ],
   "automatic_retraining_or_promotion": false,
@@ -119,5 +119,5 @@
     "1000 target-day bootstrap draws describe uncertainty; no automatic drift conclusion",
     "Selection remains the fixed top 10% rule; costs do not select a model or threshold"
   ],
-  "source_sha256": "fadda503af51efed2e23d250d915588430bcc9fd13b8e1b8382709c63d53352d"
+  "source_sha256": "e44202bda8bf56011602f0249b5e5094e4ad018aacbad82b02484cf4ad8a6919"
 }

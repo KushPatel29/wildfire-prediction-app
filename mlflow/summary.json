@@ -144,6 +144,17 @@
       "model_auc_high": 0.7704546481170942,
       "normal_for_the_month_roc_auc": 0.6949659716429343,
       "target_days": 36.0
+    },
+    {
+      "run_id": "c31cbfd6e37046d48b7dff0d8d5d7dd9",
+      "last_target_day": "2026-10-31",
+      "champion_has_fire": "v3 @ 69dbd20",
+      "model_roc_auc": 0.7281105960460008,
+      "model_top_decile_capture": 0.26993865030674846,
+      "model_auc_low": 0.6893894338988391,
+      "model_auc_high": 0.7636613772903711,
+      "normal_for_the_month_roc_auc": 0.6921852869010038,
+      "target_days": 39.0
     }
   ]
 }
