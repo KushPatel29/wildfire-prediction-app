@@ -69,6 +69,10 @@ class Snapshot:
             array = np.asarray(values, dtype=float)
             return np.where(array < 0, np.nan, array / scale)
 
+        if not payload.get("as_of") or not payload.get("days"):
+            # Between seasons the publisher writes a snapshot with no forecast in it:
+            # there is nothing to grade, so it is skipped like any unreadable one.
+            raise ValueError("no forecast in this snapshot (between seasons)")
         spots = np.asarray(payload.get("hotspots") or [], dtype=float).reshape(-1, 2)
         return cls(
             sha=sha,
