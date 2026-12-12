@@ -170,3 +170,12 @@ def test_the_readme_quotes_the_committed_track_record():
     report = json.loads(report_file.read_text(encoding="utf-8"))
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert pipeline.readme_block(report) in readme
+
+
+def test_a_snapshot_published_between_seasons_is_skipped_not_fatal():
+    """Off-season snapshots carry no as_of and no days; grading must skip them."""
+    empty = {"version": 1, "generated_at": "2026-12-08T07:15:18+00:00", "as_of": None, "days": [],
+             "lead_days": [], "cells": [], "normal": [], "risk": [], "large": [], "scale": 1000,
+             "large_scale": 1000, "hotspots": [], "stations_used": 0}
+    with pytest.raises(ValueError):
+        T.Snapshot.from_json("abc1234", empty)
