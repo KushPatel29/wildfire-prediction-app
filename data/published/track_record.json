@@ -254,14 +254,14 @@
     "draws": 1000,
     "resampled": "target days"
   },
-  "generated_on": "2026-12-15",
-  "last_hotspot_day": "2026-12-14",
+  "generated_on": "2026-12-21",
+  "last_hotspot_day": "2026-12-20",
   "forecasts_graded": 40,
   "excluded": {
     "published": 78,
     "off_grid": 1,
     "republished_same_day": 37
   },
-  "hotspot_days": 96,
-  "hotspot_days_requested": 99
+  "hotspot_days": 102,
+  "hotspot_days_requested": 105
 }
